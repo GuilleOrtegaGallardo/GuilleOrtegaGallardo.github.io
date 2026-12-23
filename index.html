@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Guillermo Ortega — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <a class="brand" href="#inicio"><i></i>G. ORTEGA</a>
+  <div class="links">
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#trayectoria">Trayectoria</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="inicio">
+  <!-- capa 0 · cielo -->
+  <div class="layer" data-depth="0.06">
+    <div class="stars"></div>
+    <div class="sun"></div>
+  </div>
+
+  <!-- capa 1 · skyline lejano -->
+  <div class="layer" data-depth="0.16" aria-hidden="true">
+    <svg viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice">
+      <path fill="#16294d" d="M0,420 L0,300 L70,300 L70,238 L120,238 L120,300 L190,300 L190,205 L215,205 L215,180 L240,180 L240,205 L268,205 L268,300 L350,300 L350,252 L430,252 L430,300 L520,300 L520,222 L560,222 L560,196 L600,196 L600,222 L640,222 L640,300 L730,300 L730,262 L820,262 L820,300 L905,300 L905,214 L945,214 L945,188 L985,188 L985,214 L1025,214 L1025,300 L1115,300 L1115,246 L1200,246 L1200,300 L1285,300 L1285,228 L1360,228 L1360,300 L1445,300 L1445,258 L1530,258 L1530,300 L1600,300 L1600,420 Z"/>
+      <g fill="#ffd479" opacity=".75">
+        <rect x="205" y="232" width="7" height="9"/><rect x="228" y="252" width="7" height="9"/><rect x="545" y="244" width="7" height="9"/>
+        <rect x="578" y="266" width="7" height="9"/><rect x="930" y="238" width="7" height="9"/><rect x="963" y="260" width="7" height="9"/>
+        <rect x="1312" y="250" width="7" height="9"/><rect x="96" y="260" width="7" height="9"/><rect x="1472" y="278" width="7" height="9"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- capa 2 · colina / muralla -->
+  <div class="layer" data-depth="0.30" aria-hidden="true">
+    <svg viewBox="0 0 1600 340" preserveAspectRatio="xMidYMax slice">
+      <path fill="#0d1e3d" d="M0,340 L0,268 Q240,196 520,238 Q760,272 980,224 Q1260,164 1600,246 L1600,340 Z"/>
+      <g fill="#0a1832">
+        <rect x="1180" y="150" width="150" height="86"/>
+        <rect x="1180" y="136" width="18" height="18"/><rect x="1214" y="136" width="18" height="18"/>
+        <rect x="1248" y="136" width="18" height="18"/><rect x="1282" y="136" width="18" height="18"/><rect x="1312" y="136" width="18" height="18"/>
+        <rect x="1146" y="176" width="36" height="60"/><rect x="1328" y="176" width="36" height="60"/>
+      </g>
+      <rect x="1244" y="196" width="22" height="40" rx="11" fill="#ffb02e" opacity=".9"/>
+    </svg>
+  </div>
+
+  <!-- texto principal -->
+  <div class="hero-text" id="heroText">
+    <p class="place">Badajoz · España</p>
+    <h1>Guillermo<span class="thin">Ortega Gallardo</span></h1>
+    <p class="role">Desarrollador <span>Java</span> · Frontend · Backend · Bases de datos</p>
+    <p class="sub">Construyo aplicaciones web y móviles con código limpio y datos bien ordenados. DAW titulado, DAM en curso.</p>
+  </div>
+
+  <!-- capa 3 · tarjetas flotantes -->
+  <div class="layer" data-depth="0.55">
+    <div class="float-card fc-code mono" aria-hidden="true">
+      <div class="dots"><i></i><i></i><i></i></div>
+      <div><span class="kw">public class</span> <span class="fn">Muestra</span> {</div>
+      <div>&nbsp;&nbsp;<span class="kw">private</span> String codigo;</div>
+      <div>&nbsp;&nbsp;<span class="cm">// etiqueta lista ✓</span></div>
+      <div>}</div>
+    </div>
+    <div class="float-card fc-db mono" aria-hidden="true">
+      <div class="dots"><i></i><i></i><i></i></div>
+      <div class="db-row"><span>muestras</span><b>SELECT</b></div>
+      <div class="db-row"><span>etiquetas</span><b>JOIN</b></div>
+      <div class="db-row"><span>resultados</span><b>WHERE</b></div>
+    </div>
+    <div class="float-card fc-phone" aria-hidden="true">
+      <div class="phone">
+        <div class="bar blue"></div><div class="bar"></div><div class="bar amber"></div><div class="bar"></div>
+        <div class="btn">Android</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- capa 4 · mesa de trabajo -->
+  <div class="layer" data-depth="0.78" aria-hidden="true">
+    <div class="grid-floor"></div>
+    <svg viewBox="0 0 1600 330" preserveAspectRatio="xMidYMax slice">
+      <path fill="#050b18" d="M0,330 L0,300 Q800,262 1600,300 L1600,330 Z"/>
+      <!-- monitor izquierdo -->
+      <g>
+        <rect x="470" y="96" width="300" height="188" rx="12" fill="#050b18"/>
+        <rect x="484" y="110" width="272" height="160" rx="6" fill="#0e2a5c"/>
+        <rect x="502" y="130" width="120" height="11" rx="5" fill="#2f6bff"/>
+        <rect x="502" y="156" width="200" height="9" rx="4" fill="#ffffff38"/>
+        <rect x="502" y="176" width="168" height="9" rx="4" fill="#ffffff38"/>
+        <rect x="502" y="196" width="216" height="9" rx="4" fill="#38c6d966"/>
+        <rect x="502" y="224" width="86" height="26" rx="7" fill="#ffb02e"/>
+        <rect x="604" y="284" width="32" height="30" fill="#050b18"/>
+        <rect x="552" y="312" width="136" height="10" rx="5" fill="#050b18"/>
+      </g>
+      <!-- monitor derecho -->
+      <g>
+        <rect x="820" y="76" width="330" height="208" rx="12" fill="#050b18"/>
+        <rect x="834" y="90" width="302" height="180" rx="6" fill="#081226"/>
+        <rect x="852" y="110" width="150" height="10" rx="5" fill="#6fe3c1" opacity=".85"/>
+        <rect x="876" y="134" width="196" height="9" rx="4" fill="#7db4ff88"/>
+        <rect x="876" y="154" width="150" height="9" rx="4" fill="#ffffff30"/>
+        <rect x="852" y="178" width="110" height="9" rx="4" fill="#ffd47988"/>
+        <rect x="876" y="202" width="210" height="9" rx="4" fill="#ffffff30"/>
+        <rect x="852" y="226" width="80" height="9" rx="4" fill="#6fe3c188"/>
+        <rect x="969" y="284" width="32" height="30" fill="#050b18"/>
+        <rect x="917" y="312" width="136" height="10" rx="5" fill="#050b18"/>
+      </g>
+      <!-- lámpara -->
+      <g stroke="#050b18" stroke-width="13" stroke-linecap="round" fill="none">
+        <path d="M1246,314 L1288,196 L1352,150"/>
+      </g>
+      <path d="M1332,118 L1404,150 L1368,196 L1308,164 Z" fill="#050b18"/>
+      <circle cx="1358" cy="176" r="13" fill="#ffb02e"/>
+      <!-- planta -->
+      <g fill="#050b18">
+        <path d="M352,314 L366,262 L414,262 L428,314 Z"/>
+        <path d="M390,262 Q356,196 306,182 Q344,238 382,252 Q372,186 404,140 Q420,204 398,254 Q430,192 478,176 Q444,240 400,260 Z"/>
+      </g>
+      <!-- teclado -->
+      <rect x="660" y="306" width="300" height="16" rx="8" fill="#050b18"/>
+    </svg>
+  </div>
+
+  <!-- capa 5 · primer plano -->
+  <div class="layer" data-depth="1.15" aria-hidden="true">
+    <div class="giant">PORTFOLIO</div>
+  </div>
+
+  <a class="scroll-cue" href="#sobre-mi"><span class="mouse"></span>Scroll</a>
+</header>
+
+<!-- ============ SOBRE MÍ ============ -->
+<section id="sobre-mi">
+  <div class="bg-num" data-parallax="0.10" aria-hidden="true">01</div>
+  <p class="kicker reveal">Sobre mí</p>
+  <h2 class="reveal">Del diseño de instalaciones solares al desarrollo de software.</h2>
+  <div class="about-grid">
+    <div class="reveal">
+      <p>Soy <b>Guillermo Luis Ortega Gallardo</b>, desarrollador de Badajoz especializado en <b>Java, frontend y bases de datos</b>. Me gusta que las aplicaciones se entiendan de un vistazo: interfaces claras por delante y datos bien estructurados por detrás.</p>
+      <p>Titulado en <b>Desarrollo de Aplicaciones Web (DAW)</b> y actualmente cursando <b>Desarrollo de Aplicaciones Multiplataforma (DAM)</b>, donde trabajo con Android, programación de servicios y procesos, y sistemas de gestión empresarial.</p>
+      <p>Antes del código vino la energía: grado superior en <b>Eficiencia Energética y Energía Solar Térmica</b>, con experiencia en diseño de instalaciones solares y auditoría energética. Esa mezcla me da una forma práctica de resolver problemas: medir, ordenar y construir.</p>
+    </div>
+    <aside class="facts reveal" data-parallax="-0.045">
+      <h3>En resumen</h3>
+      <ul>
+        <li><span>Base</span><b>Badajoz</b></li>
+        <li><span>Especialidad</span><b>Java · Frontend · BBDD</b></li>
+        <li><span>DAW</span><b>Titulado</b></li>
+        <li><span>DAM</span><b>En curso</b></li>
+        <li><span>Energía solar</span><b>Titulado</b></li>
+        <li><span>GitHub</span><b>GuilleOrtegaGallardo</b></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ PROYECTOS ============ -->
+<section id="proyectos" style="padding-top:20px">
+  <div class="bg-num" data-parallax="0.10" aria-hidden="true">02</div>
+  <p class="kicker reveal">Proyectos</p>
+  <h2 class="reveal">Trabajo que se puede abrir, leer y ejecutar.</h2>
+  <p class="lead reveal">Aplicaciones y prácticas reales de mi formación en DAW y DAM, junto a la experiencia en empresa y en el sector energético.</p>
+
+  <div class="projects">
+    <article class="project reveal" data-parallax="-0.03">
+      <div class="visual v-lab" aria-hidden="true">
+        <div class="label-card">
+          <div class="t">LABORATORIO · MUESTRA</div>
+          <div class="n">TFG_GOG</div>
+          <div class="barcode"></div>
+          <div class="code">8 410293 771204</div>
+        </div>
+      </div>
+      <div class="body">
+        <p class="tag">Proyecto final · DAW</p>
+        <h3>TFG_GOG — Gestión de laboratorio</h3>
+        <p>Aplicación para gestionar muestras de laboratorio con generación de etiquetas con código de barras: registro, identificación y seguimiento de cada muestra sin perderla de vista.</p>
+        <div class="chips"><span>Java</span><span>Bases de datos</span><span>Código de barras</span></div>
+      </div>
+    </article>
+
+    <article class="project reveal" data-parallax="0.03">
+      <div class="visual v-android" aria-hidden="true">
+        <div class="mini-phone">
+          <div class="bar g"></div><div class="bar w"></div><div class="bar"></div>
+          <div class="tile"></div><div class="bar w"></div>
+          <div class="btn">Abrir app</div>
+        </div>
+      </div>
+      <div class="body">
+        <p class="tag">DAM · Android</p>
+        <h3>PMDM — Apps Android</h3>
+        <p>Prácticas de Programación Multimedia y Dispositivos Móviles en Android Studio: interfaces móviles, navegación entre pantallas y lógica de aplicación en el bolsillo.</p>
+        <div class="chips"><span>Android Studio</span><span>Java</span><span>UI móvil</span></div>
+      </div>
+    </article>
+
+    <article class="project reveal" data-parallax="-0.03">
+      <div class="visual v-java" aria-hidden="true">
+        <div class="term">
+          <div><span class="g">$</span> java Servidor</div>
+          <div>Escuchando en puerto <span class="y">5000</span>…</div>
+          <div>Cliente conectado <span class="g">✓</span></div>
+          <div>Hilo lanzado <span class="g">✓</span></div>
+        </div>
+      </div>
+      <div class="body">
+        <p class="tag">DAM · Java</p>
+        <h3>PSP — Servicios y procesos</h3>
+        <p>Programación de Servicios y Procesos: concurrencia con hilos, comunicación entre procesos y aplicaciones cliente-servidor que responden sin bloquearse.</p>
+        <div class="chips"><span>Java</span><span>Hilos</span><span>Sockets</span></div>
+      </div>
+    </article>
+
+    <article class="project reveal" data-parallax="0.03">
+      <div class="visual v-sge" aria-hidden="true">
+        <div class="dash">
+          <div class="bars"><i style="height:38%"></i><i style="height:58%"></i><i style="height:46%"></i><i style="height:76%"></i><i style="height:64%"></i><i style="height:92%"></i></div>
+          <div class="row"><span>Clientes</span><b>Gestión</b></div>
+          <div class="row"><span>Pedidos</span><b>Control</b></div>
+          <div class="row"><span>Informes</span><b>Datos</b></div>
+        </div>
+      </div>
+      <div class="body">
+        <p class="tag">DAM · Gestión</p>
+        <h3>SGE — Sistemas de gestión empresarial</h3>
+        <p>Cómo una empresa ordena su día a día con software: clientes, pedidos e informes sobre una base de datos que no se convierte en un cajón desastre.</p>
+        <div class="chips"><span>ERP</span><span>Bases de datos</span><span>Informes</span></div>
+      </div>
+    </article>
+
+    <article class="project reveal" data-parallax="-0.03">
+      <div class="visual v-ada" aria-hidden="true">
+        <div class="browser">
+          <div class="top"><i></i><i></i><i></i></div>
+          <div class="in">
+            <div class="h"></div><div class="l" style="width:92%"></div><div class="l" style="width:78%"></div>
+            <span class="cta">Mejora aplicada</span>
+          </div>
+        </div>
+      </div>
+      <div class="body">
+        <p class="tag">Empresa · Prácticas</p>
+        <h3>ADA Sistemas</h3>
+        <p>Prácticas en empresa trabajando sobre producto real: mejoras de frontend y tareas con bases de datos, con el ritmo y las revisiones de un equipo de verdad.</p>
+        <div class="chips"><span>Frontend</span><span>Bases de datos</span><span>Trabajo en equipo</span></div>
+      </div>
+    </article>
+
+    <article class="project reveal" data-parallax="0.03">
+      <div class="visual v-solar" aria-hidden="true">
+        <div class="sun-mini"></div>
+        <div class="panel"></div>
+      </div>
+      <div class="body">
+        <p class="tag">Energía · Titulado</p>
+        <h3>Energía solar y eficiencia</h3>
+        <p>Diseño de instalaciones solares térmicas y fotovoltaicas y auditoría energética. La base técnica con la que aprendí a dimensionar, calcular y no dar un número por bueno sin comprobarlo.</p>
+        <div class="chips"><span>Solar térmica</span><span>Fotovoltaica</span><span>Auditoría energética</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ STACK ============ -->
+<section style="padding-top:10px">
+  <div class="bg-num" data-parallax="0.10" aria-hidden="true">03</div>
+  <p class="kicker reveal">Herramientas</p>
+  <h2 class="reveal">Con qué construyo.</h2>
+  <div class="stack-band reveal" style="margin-top:44px">
+    <div class="glow" data-parallax="0.16" aria-hidden="true"></div>
+    <div class="stack-grid">
+      <div>
+        <h3>Lenguajes y plataformas</h3>
+        <ul>
+          <li>Java<small>Aplicaciones, servicios y procesos</small></li>
+          <li>Android<small>Apps móviles con Android Studio</small></li>
+          <li>HTML · CSS · JavaScript<small>Interfaces web con movimiento</small></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Datos</h3>
+        <ul>
+          <li>SQL<small>Consultas y diseño de esquemas</small></li>
+          <li>Bases de datos relacionales<small>Orden antes que volumen</small></li>
+          <li>Sistemas de gestión<small>Clientes, pedidos, informes</small></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Forma de trabajar</h3>
+        <ul>
+          <li>Git y GitHub<small>Un repositorio por asignatura y proyecto</small></li>
+          <li>NetBeans · VS Code<small>El entorno según la tarea</small></li>
+          <li>Documentación<small>Memorias con capturas y código explicado</small></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRAYECTORIA ============ -->
+<section id="trayectoria" style="padding-top:20px">
+  <div class="bg-num" data-parallax="0.10" aria-hidden="true">04</div>
+  <p class="kicker reveal">Trayectoria</p>
+  <h2 class="reveal">Dos grados, un mismo oficio: construir cosas que funcionan.</h2>
+
+  <div class="timeline">
+    <div class="t-item reveal">
+      <div class="when">2025 — hoy</div>
+      <div>
+        <h3>DAM — Desarrollo de Aplicaciones Multiplataforma<span class="now">En curso</span></h3>
+        <p>Android, programación de servicios y procesos y sistemas de gestión empresarial en el IES Augustóbriga. Cada práctica, guardada y documentada como biblioteca de trabajo.</p>
+      </div>
+    </div>
+    <div class="t-item reveal">
+      <div class="when">Prácticas</div>
+      <div>
+        <h3>ADA Sistemas</h3>
+        <p>Mejoras de frontend y trabajo con bases de datos sobre aplicaciones reales, dentro de un equipo de desarrollo.</p>
+      </div>
+    </div>
+    <div class="t-item reveal">
+      <div class="when">2019 — 2022</div>
+      <div>
+        <h3>DAW — Desarrollo de Aplicaciones Web</h3>
+        <p>Titulado. Proyecto final TFG_GOG: gestión de laboratorio con etiquetas de código de barras para muestras.</p>
+      </div>
+    </div>
+    <div class="t-item reveal">
+      <div class="when">2013 — 2016</div>
+      <div>
+        <h3>Eficiencia Energética y Energía Solar Térmica</h3>
+        <p>Titulado. Diseño de instalaciones solares térmicas y fotovoltaicas, con experiencia en auditoría energética.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<footer id="contacto">
+  <div class="layer" data-depth="0.35" aria-hidden="true">
+    <svg viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice">
+      <path fill="#0d1e3d" d="M0,300 L0,214 Q300,140 640,196 Q980,250 1240,182 Q1440,132 1600,196 L1600,300 Z"/>
+      <g fill="#ffd479" opacity=".8">
+        <rect x="330" y="196" width="7" height="9"/><rect x="820" y="222" width="7" height="9"/><rect x="1330" y="188" width="7" height="9"/>
+      </g>
+    </svg>
+  </div>
+  <p class="kicker reveal" style="position:relative;z-index:2">Contacto</p>
+  <h2 class="reveal">¿Construimos algo?</h2>
+  <p class="lead reveal">Busco mi sitio en un equipo de desarrollo. Si tienes un proyecto, una vacante o simplemente quieres ver el código, escríbeme.</p>
+  <div class="contact-btns reveal">
+    <a class="btn primary" href="mailto:guillecrb@gmail.com">guillecrb@gmail.com</a>
+    <a class="btn ghost" href="#proyectos">Ver proyectos</a>
+  </div>
+  <div class="foot-meta">
+    <span>© <span id="year">2026</span> Guillermo Luis Ortega Gallardo</span>
+    <span class="mono">Badajoz · Java / Frontend / Bases de datos</span>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
