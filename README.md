@@ -14,8 +14,10 @@ reaccionan al movimiento del ratón.
 
 - **Sobre mí** — DAW titulado, DAM en curso y grado superior de
   Eficiencia Energética y Energía Solar Térmica titulado.
-- **Proyectos** — TFG_GOG, PMDM Android, PSP Java, SGE, prácticas en
-  ADA Sistemas y energía solar.
+- **Proyectos (11)** — Moustache Barber Badajoz, Cines Aurora, Familia
+  Tombsworn, Portfolio 02 y Portfolio Curved con enlace a su demo, más
+  TFG_GOG, PMDM Android, PSP Java, SGE, prácticas en ADA Sistemas y
+  energía solar.
 - **Herramientas y trayectoria**.
 - **Contacto** — guillecrb@gmail.com.
 
